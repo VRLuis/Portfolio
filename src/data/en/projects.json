@@ -1,5 +1,18 @@
 [
     {
+        "projectName": "DoItStill",
+        "projectDescription": "A desktop focus app for Windows and Linux, combining task notes, focus sessions, and optional desktop integrations. Currently in development, with an experimental personal beta available. Current version: v0.1.0.",
+        "projectImage": "doitstill-logo.png",
+        "projectLink": "https://github.com/VRLuis/DoItStill",
+        "projectWeb": "",
+        "projectTechnologies": [
+            "Dart",
+            "C++",
+            "CMake"
+        ],
+        "inProgress": true
+    },
+    {
         "projectName": "Accident Simulation",
         "projectDescription": "This project was created during a job interview. A simulation to model and analyze traffic accidents. By placing vehicles on a virtual board, we can study collision dynamics and their impact on road safety. This project aims to provide insights for accident prevention and improve safety measures on highways.",
         "projectImage": "accident-simulation.png",

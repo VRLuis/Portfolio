@@ -1,5 +1,18 @@
 [
     {
+        "projectName": "DoItStill",
+        "projectDescription": "Una aplicación de escritorio para concentrarse en Windows y Linux, que combina notas de tareas, sesiones de concentración e integraciones de escritorio opcionales. Actualmente está en desarrollo y cuenta con una beta personal experimental. Versión actual: v0.1.0.",
+        "projectImage": "doitstill-logo.png",
+        "projectLink": "https://github.com/VRLuis/DoItStill",
+        "projectWeb": "",
+        "projectTechnologies": [
+            "Dart",
+            "C++",
+            "CMake"
+        ],
+        "inProgress": true
+    },
+    {
         "projectName": "Simulación de accidentes",
         "projectDescription": "Este proyecto se realizó durante una entrevista de trabajo. Una simulación para modelar y analizar accidentes de tráfico. Al colocar vehículos en un tablero virtual, podemos estudiar la dinámica de las colisiones y su impacto en la seguridad vial. Este proyecto busca aportar información para la prevención de accidentes y mejorar las medidas de seguridad en las carreteras.",
         "projectImage": "accident-simulation.png",
